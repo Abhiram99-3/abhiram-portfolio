@@ -63,7 +63,7 @@ export function Hero() {
             <div className="relative">
               <div className="w-80 h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden border-4 border-primary/20 animate-float">
                 <img
-                  src="/professional-ai-engineer-in-blue-suit--modern-port.jpg"
+                  src="/unnamed.jpg"
                   alt="Kothuri Abhiram - AI Engineer"
                   className="w-full h-full object-cover"
                 />
